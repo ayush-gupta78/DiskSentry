@@ -1,0 +1,13 @@
+/target/
+/.env
+/.env.*
+!/.env.example
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log
+/disksentry-bench-*/
+/benchmark-*.json
